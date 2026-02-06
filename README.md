@@ -1,16 +1,23 @@
-# task_02
+# Task: Pinch to Zoom Image
 
-A new Flutter project.
+This Flutter application allows users to scale (zoom in and zoom out) an image using gesture interaction.
 
-## Getting Started
+## Features
+- Image scaling functionality
+- Zoom in and zoom out controls
+- Smooth UI updates using state management
 
-This project is a starting point for a Flutter application.
+## Concepts Used
+- `GestureDetector`
+- `onScaleUpdate`
+- `Transform.scale`
+- State management with `setState()`
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+1. Ensure Flutter is installed.
+2. Run:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```
+flutter pub get
+flutter run -d chrome
+```
